@@ -25,8 +25,8 @@ keywords:
   - panduan operator sekolah
   - survei kepuasan masyarakat sekolah
 author: Admin
-image: /assets/images/skm-online-operator-sekolah.jpg
-featured_image: /assets/images/skm-online-operator-sekolah.jpg
+image: /assets/images/skm-online-operator-sekolah.jpeg
+featured_image: /assets/images/skm-online-operator-sekolah.jpeg
 permalink: /panduan-skm-online-konsolidasi-data-operator-sekolah/
 
 canonical_url: "https://rujianiamika.github.io/panduan-skm-online-konsolidasi-data-operator-sekolah/"

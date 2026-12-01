@@ -11,7 +11,7 @@ Ini adalah halaman depan blog saya. Di sini Anda akan menemukan artikel-artikel 
 
 ## Tentang Blog Ini
 
-Blog ini dibuat menggunakan Jekyll, sebuah static site generator yang sederhana namun powerful. Saya menggunakannya untuk berbagi pengetahuan dan pengalaman saya.
+Blog simpel berbasis Jekyll yang jadi wadah berbagi cerita, catatan lapangan, dan pengalaman seputar dunia operator sekolah serta dinamika pendidikan sehari-hari.
 
 ## Fitur-Fitur
 

@@ -60,9 +60,9 @@ Koneksi internet hanya diperlukan saat Anda ingin menggunakan fitur asisten pint
 Silakan pilih versi aplikasi Windows sesuai kebutuhan perangkat sekolah Anda:
 
 * **Versi Installer** (Direkomendasikan untuk pemasangan permanen di laptop/PC sekolah):  
-  [Download Asisten PBD - Versi Installer](https://mega.nz/file/8Q5GUITY#YvIh8GhP4ItqxCwav5QzAmnEGuYqM8npgpeejl9A5fY)
+  [Download Asisten PBD - Versi Installer](https://mega.nz/file/dIYwzYyZ#FOzOdDRjZ8A_pIuCSoRl1EqjAQZUTyrmVNM-s5pVqP8)
 
 * **Versi Portable** (Praktis langsung dijalankan tanpa perlu instalasi, cocok disimpan di flashdisk):  
-  [Download Asisten PBD - Versi Portable](https://mega.nz/file/kBImzTSb#oI8KMdEzx5ByTabHo-pjTNbXq_gHOFFWB0wKBdmSyDU)
+  [Download Asisten PBD - Versi Portable](https://mega.nz/file/8UJjlJbL#GeSH9DXyGwOQWwPUzDNeuvgk3E_jT8Ld-O7JEQw-2vo)
 
 Dengan alur yang terstruktur dari Rapor Pendidikan hingga LPJ, pekerjaan administrasi perencanaan dan pelaporan dana BOS di sekolah diharapkan menjadi jauh lebih ringan, rapi, dan minim kesalahan hitung.

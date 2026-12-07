@@ -59,6 +59,8 @@ Koneksi internet hanya diperlukan saat Anda ingin menggunakan fitur asisten pint
 
 Silakan pilih versi aplikasi Windows sesuai kebutuhan perangkat sekolah Anda:
 
+* **Versi Update 1.0.1** (Versi ini jauh lebih ringan dan file lebih kecil):  
+  [Download Asisten PBD - Versi Portable](https://mega.nz/file/BBwXUAZT#GVGKW_e1dTITilknBVNaYJb2_0VNYW0ces0wBNK4IWA)
 * **Versi Installer** (Direkomendasikan untuk pemasangan permanen di laptop/PC sekolah):  
   [Download Asisten PBD - Versi Installer](https://mega.nz/file/dIYwzYyZ#FOzOdDRjZ8A_pIuCSoRl1EqjAQZUTyrmVNM-s5pVqP8)
 
